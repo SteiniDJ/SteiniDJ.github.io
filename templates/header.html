@@ -1,0 +1,15 @@
+<div class="masthead">
+  <nav>
+    <ul class="nav nav-justified">
+      <li ng-class="{ active: $state.includes('home')}"><a href="#/{{$state.href('home')}}">Forsíða</a></li>
+      <li ng-class="{ active: $state.includes('medals')}"><a href="#/medals{{$state.href('medals')}}">Olympic Medals</a></li>
+      <li ng-class="{ active: $route.current.activeNav === 'forms'}"><a href="#/forms">Form</a></li>
+      <li ng-class="{ active: $route.current.activeNav === 'text'}"><a href="#/text">Content</a></li>
+    </ul>
+  </nav>
+</div>
+<div class="jumbotron" id="jumbomin">
+  <h2>TÖL306G - Vefforritun</h2>
+      <p class="lead">Þorsteinn D. Jörundsson<br />
+      thj122@hi.is ● gusjoruth@student.gu.se</p>
+</div>
