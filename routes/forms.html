@@ -1,4 +1,124 @@
-<h2>Forms.html</h2>
-<p>
-    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quis ullam facilis accusamus cupiditate labore consequatur, nulla excepturi molestiae animi odit!
-</p>
+<h2>Upplýsingar um þig</h2>
+
+<form class="form-horizontal">
+    <fieldset>
+
+        <legend>Notandi</legend>
+
+        <!-- Notendanafn -->
+        <div class="form-group">
+            <label class="col-md-4 control-label" for="userName">Notendanafn</label>
+            <div class="col-md-4">
+                <input
+                    id="userName"
+                    name="userName"
+                    type="text"
+                    class="form-control input-md"
+                    tabindex="1">
+
+            </div>
+        </div>
+
+        <!-- Netfang -->
+        <div class="form-group">
+            <label class="col-md-4 control-label" for="email">Netfang</label>
+            <div class="col-md-4">
+                <input
+                    id="email"
+                    name="email"
+                    type="text"
+                    class="form-control input-md">
+            </div>
+        </div>
+
+        <!-- Lykilorð -->
+        <div class="form-group">
+            <label class="col-md-4 control-label" for="password">Lykilorð</label>
+            <div class="col-md-4">
+                <input
+                    id="password1"
+                    name="password1"
+                    type="password"
+                    placeholder="Lykilorð"
+                    class="form-control input-md"
+                    ng-model="password1"
+                    ng-required>
+            </div>
+        </div>
+
+        <!-- Lykilorð Repeat -->
+        <div class="form-group">
+            <label class="col-md-4 control-label" for="passwordRepeat">Endurtakið Lykilorð</label>
+            <div class="col-md-4">
+                <input
+                    id="password2"
+                    name="password2"
+                    type="password"
+                    placeholder="Lykilorð"
+                    class="form-control input-md"
+                    ng-model="password2"
+                    ng-required
+                    pw-check="password1">
+                <span class="help-block">Endurtakið lykilorð</span>
+            </div>
+        </div>
+
+    </fieldset>
+</form>
+
+<form class="form-horizontal">
+    <fieldset>
+
+        <legend>Upplýsingar</legend>
+
+        <!-- Nafn -->
+        <div class="form-group">
+            <label class="col-md-4 control-label" for="formName">Nafn</label>
+            <div class="col-md-4">
+                <input
+                    id="formName"
+                    name="formName"
+                    type="text"
+                    class="form-control input-md">
+            </div>
+        </div>
+
+        <!-- Hæfni -->
+        <div class="form-group">
+            <label class="col-md-4 control-label" for="formSkills">Hæfni</label>
+            <div class="col-md-4">
+                <select class="form-control" id="selectbasic" name="formSkills">
+                    <option value="1">Byrjandi</option>
+                    <option value="2">Meðal þekking</option>
+                    <option value="3">Sérfræðingur</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Fjöldi -->
+        <div class="form-group" id="formQty">
+            <label class="col-md-4 control-label" for="formQty">Fjöldi</label>
+            <div class="col-md-4">
+                <input type="radio" name="formQty" value="0"><label for="formQty">0</label>
+                <input type="radio" name="formQty" value="10"><label for="formQty">10</label>
+                <input type="radio" name="formQty" value="20"><label for="formQty">20</label>
+                <input type="radio" name="formQty" value="30+"><label for="formQty">30+</label>
+            </div>
+        </div>
+
+        <!-- Um Mig -->
+        <div class="form-group">
+            <label class="col-md-4 control-label" for="formAbout">Um mig</label>
+            <div class="col-md-4">
+                <textarea name="formAbout" cols="40"></textarea><br />
+                <input type="checkbox" name="formShow" value="showInfo">
+                <label for="formShow">Sýna mínar upplýsingar</label>
+            </div>
+        </div>
+
+        <p><a href="#/">Aftur á forsíðu</a></p>
+
+
+
+    </fieldset>
+</form>

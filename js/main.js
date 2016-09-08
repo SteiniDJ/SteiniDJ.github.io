@@ -7,45 +7,47 @@
  * Main AngularJS Web Application
  */
 var app = angular.module('thorsteinnPortfolio', [
-  'ngRoute'
+    'ngRoute'
 ]);
 
 /**
  * Configure the Routes
  */
-app.config(['$routeProvider', '$locationProvider', function ($routeProvider, $locationProvider) {
+app.config(['$routeProvider', '$locationProvider', function($routeProvider, $locationProvider) {
     $routeProvider
-        // Home
+    // Home
         .when("/", {
-                        templateUrl: "routes/home.html",
-                        controller: "PageCtrl",
-                        activeNav: 'home'
-                    })
+            templateUrl: "routes/home.html",
+            controller: "PageCtrl",
+            activeNav: 'home'
+        })
         // Pages
         .when("/forms", {
-                        templateUrl: "routes/forms.html",
-                        controller: "PageCtrl",
-                        activeNav: 'forms'
-                    })
+            templateUrl: "routes/forms.html",
+            controller: "PageCtrl",
+            activeNav: 'forms'
+        })
         .when("/medals", {
-                        templateUrl: "routes/medals.html",
-                        controller: "PageCtrl",
-                        activeNav: 'medals'
-                    })
+            templateUrl: "routes/medals.html",
+            controller: "PageCtrl",
+            activeNav: 'medals'
+        })
         .when("/text", {
-                        templateUrl: "routes/text.html",
-                        controller: "PageCtrl",
-                        activeNav: 'text'
-                    })
+            templateUrl: "routes/text.html",
+            controller: "PageCtrl",
+            activeNav: 'text'
+        })
         // else 404
-        .otherwise({redirectTo: '/'})
-    }]);
+        .otherwise({
+            redirectTo: '/'
+        })
+}]);
 
 /**
  * Controls all other Pages
  */
-app.controller('PageCtrl', ['$scope', '$route', function ($scope, $route) {
+app.controller('PageCtrl', ['$scope', '$route', function($scope, $route) {
 
-  $scope.route = $route;
+    $scope.route = $route;
 
 }]);
