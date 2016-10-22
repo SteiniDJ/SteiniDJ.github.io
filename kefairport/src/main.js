@@ -104,7 +104,7 @@ let flights = (function() {
 
     function apiCall(defaultLanguage, defaultState) {
         $.ajax({ /*eslint no-undef: "off"*/
-            'url': 'http://apis.is/flight',
+            'url': 'https://apis.is/flight',
             'type': 'GET',
             'dataType': 'json',
             'data': {
