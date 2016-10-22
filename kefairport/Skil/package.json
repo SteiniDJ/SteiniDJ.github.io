@@ -1,0 +1,35 @@
+{
+  "name": "verkefni4",
+  "version": "1.0.0",
+  "description": "Verkefni4",
+  "main": "gulpfile.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Steini",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^3.3.7",
+    "jquery": "^3.1.1",
+    "node-sass": "^3.10.1"
+  },
+  "devDependencies": {
+    "babel-cli": "^6.16.0",
+    "babel-eslint": "^7.0.0",
+    "babel-preset-es2015": "^6.16.0",
+    "babel-preset-latest": "^6.16.0",
+    "bootstrap": "^3.3.7",
+    "browser-sync": "^2.17.3",
+    "eslint": "^3.8.1",
+    "gulp": "^3.9.1",
+    "gulp-babel": "^6.1.2",
+    "gulp-eslint": "^3.0.1",
+    "gulp-sass": "^2.3.2",
+    "gulp-sass-lint": "^1.2.0",
+    "gulp-stylelint": "^3.4.0",
+    "node-sass": "^3.10.1",
+    "sass-lint": "^1.9.1",
+    "stylelint": "^7.5.0",
+    "stylelint-config-standard": "^13.0.2"
+  }
+}
